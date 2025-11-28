@@ -1,0 +1,52 @@
+# Root .gitignore for the Skyinten workspace (frontend + backend)
+
+### Node / package manager
+node_modules/
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+### Logs
+logs/
+*.log
+*.log.*
+
+### Builds & bundlers
+dist/
+build/
+out/
+.parcel-cache/
+.next/
+.turbo/
+.vite/
+.cache/
+
+### Environment / secrets
+.env
+.env.local
+.env.*.local
+backend/.env
+edutech-frontend/.env
+
+### Editor & OS
+.DS_Store
+Thumbs.db
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+### Misc
+coverage/
+*.tgz
+*.zip
+*.bak
+
+### Optional development data / runtime files
+backend/*.log
+backend/.data/
