@@ -75,7 +75,9 @@ function App() {
         </main>
       </Suspense>
 
-      {!hideLayout && <Footer />}
+      {/* {!hideLayout && <Footer />} */}
+      {!hideLayout && !location.pathname.startsWith("/dashboard") && <Footer />}
+
     </div>
   );
 }

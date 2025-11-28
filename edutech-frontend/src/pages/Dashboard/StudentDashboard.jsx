@@ -41,14 +41,14 @@ const PerformanceMetrics = () => {
             />
             <path
               className="circle"
-              strokeDasharray="80, 100"
+              strokeDasharray="0, 100"
               d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"
             />
           </svg>
 
           <div className="progress-text">
-            <strong>80%</strong>
-            <small>PRO LEARNER</small>
+            <strong>0</strong>
+            <small>Skill Up</small>
           </div>
         </div>
       </div>
@@ -56,37 +56,37 @@ const PerformanceMetrics = () => {
       <div className="metric-right">
         <StatCard
           label="Total enroll courses"
-          value="5"
+          value="0"
           color="#e0f7fa"
           Icon={FaBook}
         />
         <StatCard
           label="Live class attended"
-          value="70%"
+          value="0"
           color="#fce4ec"
           Icon={FaVideo}
         />
         <StatCard
           label="Course completed"
-          value="1"
+          value="0"
           color="#f1f8e9"
           Icon={FaCheckCircle}
         />
         <StatCard
           label="Quiz practised"
-          value="20"
+          value="0"
           color="#f3e5f5"
           Icon={FaQuestionCircle}
         />
         <StatCard
           label="Hours spent"
-          value="112 hrs"
+          value="0 hrs"
           color="#fff8e1"
           Icon={FaClock}
         />
         <StatCard
           label="Assignment done"
-          value="10/15"
+          value="0/0"
           color="#e8f5e9"
           Icon={FaTasks}
         />
@@ -123,10 +123,10 @@ const RecommendedCourses = () => (
   <div className="recommended-box">
     <h2>Recommended for You</h2>
     <div className="course-cards">
-      <div className="card tech-card">Data Analyst</div>
-      <div className="card tech-card">Full-Stack Bootcamp</div>
-      <div className="card tech-card">Cyber Security</div>
-      <div className="card tech-card">Cloud Computing</div>
+      <Link to="/course/dataanalyst" className="card tech-card">Data Analyst</Link>
+      <Link to="/course/fullstack" className="card tech-card">Full-Stack Bootcamp</Link>
+      <Link to="/course/cybersecurity" className="card tech-card">Cyber Security</Link>
+      <Link to="/course/cloudcomputing" className="card tech-card">Cloud Computing</Link>
     </div>
   </div>
 );
@@ -264,8 +264,6 @@ export default function StudentDashboard() {
           </li>
 
 
-
-          {/* <li className="help">Help</li> */}
           <Link to="/contact" className="help">
             Help ⓘ
           </Link>
