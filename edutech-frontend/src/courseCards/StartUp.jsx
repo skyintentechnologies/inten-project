@@ -1,17 +1,19 @@
 import React, { useEffect } from "react";
 import "./coursePageStyles.css";
 import { useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
+
 
 export default function Startup() {
   const navigate = useNavigate();
-  const handleEnroll = () => {
-    navigate("/payment", {
-      state: {
-        courseName: "Startup & Entrepreneurship Bootcamp",
-        price: 699,
-      },
-    });
-  };
+  // const handleEnroll = () => {
+  //   navigate("/payment", {
+  //     state: {
+  //       courseName: "Startup & Entrepreneurship Bootcamp",
+  //       price: 699,
+  //     },
+  //   });
+  // };
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -28,7 +30,10 @@ export default function Startup() {
           Learn how to build, launch, and scale a successful startup using
           modern business, marketing, and product strategies.
         </p>
-        <button className="coursepage-enroll-btn" onClick={handleEnroll}>Enroll Now</button>
+        {/* <button className="coursepage-enroll-btn" onClick={handleEnroll}>Enroll Now</button> */}
+        <Link to="/admin-dashboard" className="coursepage-enroll-btn">
+          Enroll Now
+        </Link>
         {/* --- stats Section --- */}
         <div className="coursepage-stats">
           <div className="coursepage-stat-item">

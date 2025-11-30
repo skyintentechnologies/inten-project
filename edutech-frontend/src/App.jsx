@@ -14,6 +14,7 @@ const Contact = lazy(() => import("./pages/Contact"));
 const About = lazy(() => import("./pages/About"));
 const LoginSignup = lazy(() => import("./components/LoginSignup"));
 const StudentDashboard = lazy(() => import("./pages/Dashboard/StudentDashboard"));
+const AdminDashboard = lazy(() => import("./pages/Dashboard/AdminDashboard"));
 const Payment = lazy(() => import("./components/Payment"));
 const ForgetPassword = lazy(() => import("./components/ForgetPassword"));
 const VerifyMail = lazy(() => import("./components/VerifyMail"));
@@ -35,7 +36,7 @@ const StartUp = lazy(() => import("./courseCards/StartUp"));
 
 function App() {
   const location = useLocation();
-  const hideLayout = location.pathname === "/login" || location.pathname.startsWith("/payment");
+  const hideLayout = location.pathname === "/login" || location.pathname.startsWith("/payment") || location.pathname.startsWith("/admin");
 
   return (
     <div className="app-container">
@@ -53,6 +54,7 @@ function App() {
             <Route path="/contact" element={<Contact />} />
             <Route path="/login" element={<LoginSignup />} />
             <Route path="/dashboard" element={<StudentDashboard />} />
+            <Route path="/admin-dashboard" element={<AdminDashboard />} />
 
             {/* --- Course Pages --- */}
             <Route path="/course/airobotics" element={<AIRobotics />} />

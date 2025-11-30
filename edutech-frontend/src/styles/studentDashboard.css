@@ -35,6 +35,7 @@
   top: 0;
   transition: transform 0.3s ease-out;
   margin-top: 86px;
+  background: #212121;
 }
 
 .sidebar ul {
@@ -78,6 +79,8 @@
   padding: 30px;
   overflow-y: auto;
   margin-top: 0;
+  background: #1A1A1A;
+  color: #fff;
 }
 
 .home-section {
@@ -87,7 +90,7 @@
 }
 
 .premium-banner {
-    background: linear-gradient(135deg, #e6e0ff, #fff);
+    background: linear-gradient(135deg, #e6e0ff, #dfd4d4);
     border-radius: 15px;
     padding: 30px;
     display: flex;
@@ -154,7 +157,7 @@
     display: grid;
     grid-template-columns: 35% 65%;
     gap: 20px;
-    background: white;
+    background: #282828;
     padding: 20px;
     border-radius: 15px;
     box-shadow: 0 3px 10px rgba(0,0,0,0.05);
@@ -267,8 +270,8 @@
 
 .stat-value {
     font-size: 16px;
-    font-weight: 600;
-    color: var(--text-primary);
+    font-weight: 500;
+    color: #fff;
 }
 
 .recommended-box {
@@ -279,6 +282,7 @@
   margin: 10px 0;
   font-size: 20px;
   color: var(--text-primary);
+  color: rgb(224, 224, 224);
 }
 
 .course-cards {
@@ -289,16 +293,16 @@
 }
 
 .card {
-  background: white;
+  background: rgba(182, 166, 166, 0.729);
   padding: 20px;
   border-radius: 12px;
   box-shadow: 0 2px 5px rgba(0,0,0,0.05);
   font-weight: 600;
   color: var(--text-primary);
   text-align: center;
-  border: 1px solid #eee;
   transition: transform 0.2s;
   text-decoration: none;
+  color: #051113;
 }
 
 .card:hover {
