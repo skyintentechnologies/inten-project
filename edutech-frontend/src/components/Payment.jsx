@@ -13,7 +13,6 @@ export default function Payment() {
   return (
     <div className="payment-wrapper">
       <div className="payment-container">
-        {/* Header */}
         <div className="payment-header">
           {/* <h2>SkyInten</h2> */}
           <p className="secure">

@@ -65,13 +65,6 @@ export default function LoginSignup() {
     <>
       <div className="auth-wrapper">
         <div className={`container ${isActive ? "active" : ""}`} id="container">
-          {/* --- MOBILE SWITCH --- */}
-          {/* <div
-            className="mobile-switch-btn"
-            onClick={() => setIsActive(!isActive)}
-          >
-            {isActive ? "Already have an account? Sign In" : "New user? Create Account"}
-          </div> */}
 
           {/* --- SignUp ---- */}
           <div className="form-container sign-up">

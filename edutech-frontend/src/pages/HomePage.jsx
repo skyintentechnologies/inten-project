@@ -138,16 +138,6 @@ function HomePage() {
           something new.
         </p>
 
-        {/* <div className="category-tags">
-          <span>Creative Arts & Design</span>
-          <span>Marketing & Sales</span>
-          <span>Data Science & Analytics</span>
-          <span>Programming Language</span>
-          <span>Science & Engineering</span>
-          <span>Writing & Communication</span>
-          <span>Digital Marketing</span>
-        </div> */}
-
         <div className="course-grid">
           <div className="course-card">
             <img

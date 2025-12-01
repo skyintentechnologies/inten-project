@@ -290,32 +290,6 @@
   margin-bottom: 40px;
 }
 
-
-/* .category-tags {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 12px;
-  margin-bottom: 40px;
-}
-
-.category-tags span {
-  background: #f3f4f6;
-  border: 1px solid #d1d5db;
-  padding: 6px 14px;
-  border-radius: 20px;
-  font-size: 0.9rem;
-  color: #111827;
-  cursor: pointer;
-  transition: all 0.3s ease;
-}
-
-.category-tags span:hover {
-  background: #10b981;
-  color: #fff;
-} */
-
-
 .course-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr); 
