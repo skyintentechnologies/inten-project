@@ -12,57 +12,6 @@ function Navbar() {
   const toggleMenu = () => setMenuOpen(!menuOpen);
 
   return (
-    // <nav className="navbar">
-    //   <div className="nav-container">
-    //     <div className="nav-logo">
-    //       <Link to="/" onClick={() => window.scrollTo(0, 0)}>
-    //         <img src={logoImg} alt="Our Logo" />
-    //         <span className="logo-text">Skyinten</span>
-    //       </Link>
-    //     </div>
-
-    //     <ul className={`nav-links ${menuOpen ? "open" : ""}`}>
-    //       <li>
-    //         <a href="/">Home</a>
-    //       </li>
-    //       <li>
-    //         <a href="/about">About</a>
-    //       </li>
-    //       <li>
-    //         <a href="/courses">Courses</a>
-    //       </li>
-    //       <li>
-    //         <a href="/hackathons">Hackathons</a>
-    //       </li>
-    //       <li>
-    //         <a href="/contact">Contact</a>
-    //       </li>
-    //     </ul>
-
-    //     {userData ?
-    //       <div className="user_profile">
-    //         <Link to="/dashboard" className="user_profile_btn">
-    //           <b>{userData.name[0].toUpperCase()}</b>
-    //         </Link>
-    //       </div>
-    //       :
-
-    //       <div className="nav-actions">
-
-    //         <Link to="/login" className="login-btn">
-    //           Login/Signup
-    //         </Link>
-
-    //         <div className="menu-icon" onClick={toggleMenu}>
-    //           {menuOpen ? <FiX /> : <FiMenu />}
-    //         </div>
-    //       </div>
-
-    //     }
-
-    //   </div>
-    // </nav>
-
     <nav className="navbar">
       <div className="nav-container">
         <div className="nav-logo">
@@ -90,7 +39,6 @@ function Navbar() {
           </li>
         </ul>
 
-        {/* Always show profile or login */}
         {userData ? (
           <div className="user_profile">
             <Link to="/dashboard" className="user_profile_btn">
