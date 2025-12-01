@@ -318,7 +318,7 @@
 .mobile-hamburger {
     display: none;
     position: fixed;
-    top: 5px;
+    top: 90px; 
     left: 15px;
     z-index: 1001;
     cursor: pointer;
