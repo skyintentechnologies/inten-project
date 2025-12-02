@@ -434,9 +434,4 @@
     gap: 12px;
     align-items: flex-start;
   }
-
-  .enroll-btn {
-    width: 100%;
-    max-width: 160px;
-  }
 }
