@@ -1,8 +1,13 @@
 import React from "react";
 import "../styles/hackathons.css";
+import { Link } from "react-router-dom";
 import hackImg1 from "../assets/hack1.webp";
 import hackImg2 from "../assets/hack2.webp";
 import hackImg3 from "../assets/hack3.webp";
+import hackImg4 from "../assets/hack4.webp";
+import hackImg5 from "../assets/hack5.webp";
+import hackImg6 from "../assets/hack6.webp";
+import hackImg7 from "../assets/hack7.webp";
 import hackathonHero from "../assets/hackathon-hero.webp";
 
 function Hackathons() {
@@ -66,24 +71,31 @@ function Hackathons() {
 
         <div className="hackathon-cards">
           <div className="hackathon-card">
-            <img src={hackImg1} className="hackathon-img" />
+            <img src={hackImg4} className="hackathon-img" />
             <h3>AI Innovation Challenge</h3>
             <p>Develop innovative AI solutions to solve real-world problems.</p>
-            <button className="register-btn">Register</button>
+            {/* <button className="register-btn">Register</button> */}
+            <Link to="/hackathon/aiinnovation" className="register-btn">
+              Register
+            </Link>
           </div>
 
           <div className="hackathon-card">
-            <img src={hackImg2} className="hackathon-img" />
+            <img src={hackImg5} className="hackathon-img" />
             <h3>Data Science Sprint</h3>
             <p>Work with datasets and build impactful analytics projects.</p>
-            <button className="register-btn">Register</button>
+            <Link to="/hackathon/datascience" className="register-btn">
+              Register
+            </Link>
           </div>
 
           <div className="hackathon-card">
-            <img src={hackImg3} className="hackathon-img" />
+            <img src={hackImg6} className="hackathon-img" />
             <h3>Web Dev Marathon</h3>
             <p>Collaborate with teams to create modern, responsive web apps.</p>
-            <button className="register-btn">Register</button>
+            <Link to="/hackathon/webdev" className="register-btn">
+              Register
+            </Link>
           </div>
         </div>
       </section>
@@ -97,38 +109,57 @@ function Hackathons() {
 
         <div className="hackathon-cards">
           <div className="hackathon-card">
-            <img src={hackImg1} alt="" className="hackathon-img" />
-            <h3>AI Innovation Challenge</h3>
-            <p>Develop innovative AI solutions to solve real-world problems.</p>
-            <button className="register-btn">Register</button>
+            <img src={hackImg3} alt="" className="hackathon-img" />
+            <h3>Mobile App Makerthon</h3>
+            <p>
+              Prototype and build mobile apps that solve real user problems.
+            </p>
+            <Link to="/hackathon/mobileapp" className="register-btn">
+              Register
+            </Link>
           </div>
 
           <div className="hackathon-card">
             <img src={hackImg2} alt="" className="hackathon-img" />
-            <h3>Data Science Sprint</h3>
-            <p>Work with datasets and build impactful analytics projects.</p>
-            <button className="register-btn">Register</button>
+            <h3>UI/UX Design Race</h3>
+            <p>
+              Craft intuitive, user-focused designs from concept to prototype.
+            </p>
+            <Link to="/hackathon/uiux" className="register-btn">
+              Register
+            </Link>
           </div>
 
           <div className="hackathon-card">
-            <img src={hackImg3} alt="" className="hackathon-img" />
+            <img src={hackImg6} alt="" className="hackathon-img" />
             <h3>Web Dev Marathon</h3>
             <p>Collaborate with teams to create modern, responsive web apps.</p>
-            <button className="register-btn">Register</button>
+            <Link to="/hackathon/webdev" className="register-btn">
+              Register
+            </Link>
           </div>
 
           <div className="hackathon-card">
-            <img src={hackImg3} alt="" className="hackathon-img" />
-            <h3>Web Dev Marathon</h3>
-            <p>Collaborate with teams to create modern, responsive web apps.</p>
-            <button className="register-btn">Register</button>
+            <img src={hackImg1} alt="" className="hackathon-img" />
+            <h3>Full-Stack Code Clash</h3>
+            <p>
+              Build complete end-to-end solutions using modern web technologies.
+            </p>
+            <Link to="/hackathon/codeclash" className="register-btn">
+              Register
+            </Link>
           </div>
 
           <div className="hackathon-card">
-            <img src={hackImg3} alt="" className="hackathon-img" />
-            <h3>Web Dev Marathon</h3>
-            <p>Collaborate with teams to create modern, responsive web apps.</p>
-            <button className="register-btn">Register</button>
+            <img src={hackImg7} alt="" className="hackathon-img" />
+            <h3>Frontend Rapid Sprint</h3>
+            <p>
+              Design and develop clean, interactive interfaces under time
+              pressure.
+            </p>
+            <Link to="/hackathon/frontendsprint" className="register-btn">
+              Register
+            </Link>
           </div>
         </div>
       </section>

@@ -33,6 +33,15 @@ const Marketing = lazy(() => import("./courseCards/Marketing"));
 const Python = lazy(() => import("./courseCards/Python"));
 const StartUp = lazy(() => import("./courseCards/StartUp"));
 
+// Hackathon Cards
+const AIInnovation = lazy(() => import("./hackathonCards/AIInnovation"));
+const CodeClash = lazy(() => import("./hackathonCards/CodeClash"));
+const DataScience = lazy(() => import("./hackathonCards/DataScience"));
+const FrontendSprint = lazy(() => import("./hackathonCards/FrontendSprint"));
+const MobileApp = lazy(() => import("./hackathonCards/MobileApp"));
+const UIUX = lazy(() => import("./hackathonCards/UIUX"));
+const WebDev = lazy(() => import("./hackathonCards/WebDev"));
+
 
 function App() {
   const location = useLocation();
@@ -73,6 +82,16 @@ function App() {
             <Route path="/payment" element={<Payment />} />
             <Route path="/forgetPassword" element={<ForgetPassword />} />
             <Route path="/verifyMail" element={<VerifyMail/>} />
+
+            {/* --- Hackathon Pages --- */}
+            <Route path="hackathon/aiinnovation" element={<AIInnovation />} />
+            <Route path="hackathon/codeclash" element={<CodeClash />} />
+            <Route path="hackathon/datascience" element={<DataScience />} />
+            <Route path="hackathon/frontendsprint" element={<FrontendSprint />} />
+            <Route path="hackathon/mobileapp" element={<MobileApp />} />
+            <Route path="hackathon/uiux" element={<UIUX />} />
+            <Route path="hackathon/webdev" element={<WebDev />} />
+
           </Routes>
         </main>
       </Suspense>

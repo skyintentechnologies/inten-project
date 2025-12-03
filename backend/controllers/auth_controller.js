@@ -1,6 +1,6 @@
 import bcrypt from "bcryptjs";
 import jwt from "jsonwebtoken";
-import userModel from "../models/model_schema.js";
+import userModel from "../models/user_schema.js";
 import transporter from "../config/nodemailer.js";
 
 
