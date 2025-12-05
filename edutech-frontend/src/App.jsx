@@ -45,7 +45,7 @@ const WebDev = lazy(() => import("./hackathonCards/WebDev"));
 
 function App() {
   const location = useLocation();
-  const hideLayout = location.pathname === "/login" || location.pathname.startsWith("/payment") || location.pathname.startsWith("/admin");
+  const hideLayout = location.pathname === "/login" || location.pathname.startsWith("/payment");
 
   return (
     <div className="app-container">
