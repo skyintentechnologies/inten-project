@@ -11,6 +11,16 @@ import hackImg7 from "../assets/hack7.webp";
 import hackathonHero from "../assets/hackathon-hero.webp";
 
 function Hackathons() {
+  const handleScroll = () => {
+    const section = document.querySelector(".hackathon-list");
+    if (section) {
+      window.scrollTo({
+        top: section.offsetTop - 70,
+        behavior: "smooth",
+      });
+    }
+  };
+
   return (
     <div className="hackathon-page">
       {/* ---- Hero Section ----- */}
@@ -22,7 +32,9 @@ function Hackathons() {
             Code <span>Create</span> Conquer!
           </h1>
 
-          <button className="hero-btn">Register Now</button>
+          <button className="hero-btn" onClick={handleScroll}>
+            Register Now
+          </button>
         </div>
       </section>
 

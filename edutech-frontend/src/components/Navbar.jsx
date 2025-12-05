@@ -6,8 +6,7 @@ import logoImg from "../assets/Logo.webp";
 import { FiMenu, FiX } from "react-icons/fi";
 
 function Navbar() {
-
-  const {userData} = useContext(AppContext)
+  const { userData } = useContext(AppContext);
   const [menuOpen, setMenuOpen] = useState(false);
 
   const toggleMenu = () => setMenuOpen(!menuOpen);
@@ -40,28 +39,27 @@ function Navbar() {
           </li>
         </ul>
 
-        {userData ?
-          <div className="user_profile">
-            <Link to="/dashboard" className="user_profile_btn">
-              <b>{userData.name[0].toUpperCase()}</b>
-            </Link> 
-          </div>  
-          :
-
-          <div className="nav-actions">
-            {/* <button className="login-btn">Login/Signup</button> */}
-
+        <div className="nav-right">
+          {!userData && (
             <Link to="/login" className="login-btn">
               Login/Signup
             </Link>
+          )}
+
+          <div className="nav-actions">
+            {userData && (
+              <div className="user_profile">
+                <Link to="/dashboard" className="user_profile_btn">
+                  <b>{userData.name[0].toUpperCase()}</b>
+                </Link>
+              </div>
+            )}
 
             <div className="menu-icon" onClick={toggleMenu}>
               {menuOpen ? <FiX /> : <FiMenu />}
             </div>
           </div>
-
-        }
-
+        </div>
       </div>
     </nav>
   );

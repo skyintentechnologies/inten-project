@@ -2,7 +2,6 @@ import React, { useEffect, useRef, useState } from "react";
 import "../styles/about.css";
 import aboutHero from "../assets/about-1.webp";
 
-
 function About() {
   useEffect(() => {
     const revealElements = document.querySelectorAll(".reveal-on-scroll");
@@ -12,7 +11,7 @@ function About() {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             entry.target.classList.add("active");
-            observer.unobserve(entry.target); 
+            observer.unobserve(entry.target);
           }
         });
       },
@@ -25,7 +24,6 @@ function About() {
     };
   }, []);
 
-  
   const [isVisible, setIsVisible] = useState(false);
   const sectionRef = useRef(null);
 
@@ -80,7 +78,7 @@ function About() {
           </p>
         </div>
       </section>
-    
+
       <section className="about-features">
         <h2>What do you get</h2>
         <div className="features-main">
@@ -112,7 +110,8 @@ function About() {
               <div className="feature-text">
                 <h4>Up to 500 courses available</h4>
                 <p>
-                  Expand your knowledge with expertly crafted courses designed for real-world success.
+                  Expand your knowledge with expertly crafted courses designed
+                  for real-world success.
                 </p>
               </div>
             </div>
@@ -130,7 +129,8 @@ function About() {
               <div className="feature-text">
                 <h4>Learn from best professors</h4>
                 <p>
-                  Gain valuable insights from top educators with real industry experience.
+                  Gain valuable insights from top educators with real industry
+                  experience.
                 </p>
               </div>
             </div>
@@ -139,13 +139,16 @@ function About() {
               <div className="feature-icon">🤝</div>
               <div className="feature-text">
                 <h4>Share courses with your friends</h4>
-                <p>Learning is better together — share knowledge and inspire others to achieve more.</p>
+                <p>
+                  Learning is better together — share knowledge and inspire
+                  others to achieve more.
+                </p>
               </div>
             </div>
           </div>
         </div>
       </section>
-      
+
       <section className="fast-facts" ref={sectionRef}>
         <h2>Fast Facts</h2>
         <p>Empowering learners through innovative online education.</p>
@@ -168,7 +171,6 @@ function About() {
           </div>
         </div>
       </section>
-     
     </div>
   );
 }

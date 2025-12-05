@@ -26,7 +26,9 @@ export default function CloudComputing() {
           Learn AWS, Azure, DevOps, and cloud infrastructure to deploy, manage,
           and scale modern applications in the cloud.
         </p>
-        <button className="coursepage-enroll-btn" onClick={handleEnroll}>Enroll Now</button>
+        <button className="coursepage-enroll-btn" onClick={handleEnroll}>
+          Enroll Now
+        </button>
 
         {/* --- stats Section --- */}
         <div className="coursepage-stats">

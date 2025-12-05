@@ -256,7 +256,6 @@
 
 
 
-
 .reveal-on-scroll {
   opacity: 0;
   transform: translateY(50px);
@@ -279,7 +278,7 @@
 .feature-item:nth-child(2),
 .fact-card:nth-child(2),
 .founder-card:nth-child(2) {
-  transition 0.2s;
+  transition: 0.2s;
 }
 .feature-card:nth-child(3),
 .feature-item:nth-child(3),

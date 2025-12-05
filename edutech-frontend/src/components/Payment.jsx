@@ -14,7 +14,6 @@ export default function Payment() {
     <div className="payment-wrapper">
       <div className="payment-container">
         <div className="payment-header">
-          {/* <h2>SkyInten</h2> */}
           <p className="secure">
             <span>🔒</span> Secure Checkout
           </p>

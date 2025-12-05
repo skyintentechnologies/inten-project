@@ -152,7 +152,7 @@ function HomePage() {
               </div>
               <div className="course-footer">
                 <span className="price">599.00 INR</span>
-                 <Link to="/course/fullstack" className="enroll-btn">
+                <Link to="/course/fullstack" className="enroll-btn">
                   Know More
                 </Link>
               </div>
@@ -216,7 +216,7 @@ function HomePage() {
               </div>
               <div className="course-footer">
                 <span className="price">599.00 INR</span>
-                 <Link to="/course/marketing" className="enroll-btn">
+                <Link to="/course/marketing" className="enroll-btn">
                   Know More
                 </Link>
               </div>

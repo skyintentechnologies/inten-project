@@ -26,7 +26,6 @@ const Contact = () => {
         </div>
       </section>
 
-
       {/* --- ContactForm Section --- */}
       <section className="contact-section">
         <div className="contact-container">

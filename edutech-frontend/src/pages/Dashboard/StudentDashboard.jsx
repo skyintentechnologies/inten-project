@@ -13,7 +13,6 @@ import {
 import axios from "axios";
 import { toast } from "react-toastify";
 
-
 const StatCard = ({ Icon, label, value, color }) => (
   <div className="stat-card">
     <div className="stat-icon" style={{ backgroundColor: color }}>
@@ -96,13 +95,14 @@ const PerformanceMetrics = () => {
 };
 
 const PremiumBanner = () => {
-
   const { userData } = useContext(AppContext);
 
   return (
     <div className="premium-banner">
       <div className="banner-content">
-        <h1>Welcome, {userData ? userData.name : "empty"} The Problem-Solver!</h1>
+        <h1>
+          Welcome, {userData ? userData.name : "empty"} The Problem-Solver!
+        </h1>
         <p>
           Learn from industry experts with exclusive content designed to boost
           your skills.
@@ -116,17 +116,25 @@ const PremiumBanner = () => {
         <img src="src/assets/student-hero.webp" alt="Student Hero" />
       </div>
     </div>
-  )
-}
+  );
+};
 
 const RecommendedCourses = () => (
   <div className="recommended-box">
     <h2>Recommended for You</h2>
     <div className="course-cards">
-      <Link to="/course/dataanalyst" className="card tech-card">Data Analyst</Link>
-      <Link to="/course/fullstack" className="card tech-card">Full-Stack Bootcamp</Link>
-      <Link to="/course/cybersecurity" className="card tech-card">Cyber Security</Link>
-      <Link to="/course/cloudcomputing" className="card tech-card">Cloud Computing</Link>
+      <Link to="/course/dataanalyst" className="card tech-card">
+        Data Analyst
+      </Link>
+      <Link to="/course/fullstack" className="card tech-card">
+        Full-Stack Bootcamp
+      </Link>
+      <Link to="/course/cybersecurity" className="card tech-card">
+        Cyber Security
+      </Link>
+      <Link to="/course/cloudcomputing" className="card tech-card">
+        Cloud Computing
+      </Link>
     </div>
   </div>
 );
@@ -135,42 +143,38 @@ export default function StudentDashboard() {
   const [activeTab, setActiveTab] = useState("home");
   const [menuOpen, setMenuOpen] = useState(false);
 
-  const { userData, backendUrl, setUserData, setIsLoggedin } = useContext(AppContext)
+  const { userData, backendUrl, setUserData, setIsLoggedin } =
+    useContext(AppContext);
   const navigate = useNavigate();
 
-  const sendVerificationOtp = async ()=>{
+  const sendVerificationOtp = async () => {
     try {
       axios.defaults.withCredentials = true;
 
-      const {data} = await axios.post(backendUrl + "/api/sendOtp");
-      if(data.success){
-        navigate("/verifyMail")
-        toast.success(data.message)
+      const { data } = await axios.post(backendUrl + "/api/sendOtp");
+      if (data.success) {
+        navigate("/verifyMail");
+        toast.success(data.message);
+      } else {
+        toast.success(data.message);
       }
-      else{
-        toast.success(data.message)
-      }
-    } 
-    catch (error) {
-      toast.error(error.message);  
+    } catch (error) {
+      toast.error(error.message);
     }
-  }
+  };
 
-  const logout = async ()=>{
+  const logout = async () => {
     try {
-
       axios.defaults.withCredentials = true;
 
-      const {data} = await axios.post(backendUrl + "/api/logout")
+      const { data } = await axios.post(backendUrl + "/api/logout");
       data.success && setIsLoggedin(false);
       data.success && setUserData(false);
-      navigate("/")
-
-    } 
-    catch (error) {
-      toast.error(error.message);  
+      navigate("/");
+    } catch (error) {
+      toast.error(error.message);
     }
-  }
+  };
 
   return (
     <div className="dashboard-container">
@@ -230,9 +234,8 @@ export default function StudentDashboard() {
             My Details
           </li>
 
-          {userData.verifiedStatus? 
-
-          <li
+          {userData.verifiedStatus ? (
+            <li
               className={activeTab === "verified" ? "active" : ""}
               onClick={() => {
                 setActiveTab("verified");
@@ -241,8 +244,7 @@ export default function StudentDashboard() {
             >
               Account Verified
             </li>
-          
-          :
+          ) : (
             <li
               className={activeTab === "verifyMail" ? "active" : ""}
               onClick={() => {
@@ -252,9 +254,7 @@ export default function StudentDashboard() {
             >
               Verify Mail
             </li>
-
-          }
-
+          )}
 
           <li
             className={activeTab === "logout" ? "active" : ""}
@@ -262,7 +262,6 @@ export default function StudentDashboard() {
           >
             Logout
           </li>
-
 
           <Link to="/contact" className="help">
             Help ⓘ
@@ -310,7 +309,9 @@ export default function StudentDashboard() {
         {activeTab === "verifyMail" && (
           <div>
             <h1>Click Send Otp To Verify Your Account</h1>
-            <button className="submitBtn" onClick={sendVerificationOtp} >Send Otp</button>
+            <button className="submitBtn" onClick={sendVerificationOtp}>
+              Send Otp
+            </button>
           </div>
         )}
 

@@ -3,13 +3,13 @@ import "./coursePageStyles.css";
 import { useNavigate } from "react-router-dom";
 
 export default function Backend() {
-    const navigate = useNavigate();
-    const handleEnroll = () => {
+  const navigate = useNavigate();
+  const handleEnroll = () => {
     navigate("/payment", {
       state: {
         courseName: "Backend Development Bootcamp",
-        price: 699
-      }
+        price: 699,
+      },
     });
   };
   useEffect(() => {
@@ -25,7 +25,9 @@ export default function Backend() {
           Learn how to build and deploy secure, scalable, and high-performance
           backend systems using industry-standard tools.
         </p>
-        <button className="coursepage-enroll-btn" onClick={handleEnroll} >Enroll Now</button>
+        <button className="coursepage-enroll-btn" onClick={handleEnroll}>
+          Enroll Now
+        </button>
 
         {/* --- Stats Section --- */}
         <div className="coursepage-stats">

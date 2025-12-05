@@ -3,13 +3,13 @@ import "./coursePageStyles.css";
 import { useNavigate } from "react-router-dom";
 
 export default function AIRobotics() {
-    const navigate = useNavigate();
-    const handleEnroll = () => {
+  const navigate = useNavigate();
+  const handleEnroll = () => {
     navigate("/payment", {
       state: {
         courseName: "AI & Robotics Engineering Bootcamp",
-        price: 699
-      }
+        price: 699,
+      },
     });
   };
 
@@ -26,7 +26,9 @@ export default function AIRobotics() {
           Learn Artificial Intelligence, Machine Learning, and Robotics
           Engineering to build intelligent, autonomous systems.
         </p>
-        <button className="coursepage-enroll-btn" onClick={handleEnroll} >Enroll Now</button>
+        <button className="coursepage-enroll-btn" onClick={handleEnroll}>
+          Enroll Now
+        </button>
         {/* --- stats Section --- */}
         <div className="coursepage-stats">
           <div className="coursepage-stat-item">

@@ -26,7 +26,9 @@ export default function CyberSecurity() {
           Learn ethical hacking, network security, threat detection, and
           defensive strategies to protect systems and data.
         </p>
-        <button className="coursepage-enroll-btn" onClick={handleEnroll}>Enroll Now</button>
+        <button className="coursepage-enroll-btn" onClick={handleEnroll}>
+          Enroll Now
+        </button>
         {/* --- stats Section --- */}
         <div className="coursepage-stats">
           <div className="coursepage-stat-item">

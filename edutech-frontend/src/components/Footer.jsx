@@ -8,7 +8,10 @@ function Footer() {
       <div className="footer-content">
         <div className="footer-left">
           <h2>SkyInten</h2>
-          <p>Accelerate your tech career with high-quality, hands-on learning experiences.</p>
+          <p>
+            Accelerate your tech career with high-quality, hands-on learning
+            experiences.
+          </p>
           <div className="social-icons">
             <a href="https://linkedin.com" target="_blank" rel="noreferrer">
               <FaLinkedin />
