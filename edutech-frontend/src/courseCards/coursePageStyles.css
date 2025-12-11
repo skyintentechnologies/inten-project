@@ -83,7 +83,7 @@
 
 /* -- General Section --- */
 .coursepage-section {
-    background-color: #5ca3cd; 
+     background: linear-gradient(135deg, #d3f8e2, #ffe6fa, #fff5e6);
     padding: 50px 20px;
     text-align: center;
     margin: 0 auto;
@@ -119,6 +119,7 @@
     align-items: flex-start;
     margin-bottom: 20px;
     color: #333;
+    font-weight: 500;
 }
 
 .coursepage-list li::before {
@@ -142,6 +143,8 @@
     margin-left: auto;
     margin-right: auto;
     margin-top: 10px;
+    color: #333;
+    font-weight: 500;
 }
 
 .coursepage-skill {
@@ -162,6 +165,7 @@
     font-size: 16px;
     color: #333;
     text-align: left;
+    font-weight: 500;
 }
 
 .coursepage-columns {
@@ -182,6 +186,8 @@
     font-size: 16px;
     max-width: 280px;
     text-align: left;
+    color: #333;
+    font-weight: 500;
 }
 
 

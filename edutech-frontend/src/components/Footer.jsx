@@ -1,5 +1,6 @@
 import React from "react";
 import "../styles/footer.css";
+import { Link } from "react-router-dom";
 import { FaLinkedin, FaEnvelope, FaInstagram } from "react-icons/fa";
 
 function Footer() {
@@ -13,15 +14,15 @@ function Footer() {
             experiences.
           </p>
           <div className="social-icons">
-            <a href="https://linkedin.com" target="_blank" rel="noreferrer">
+            {/* <a href="https://linkedin.com" target="_blank" rel="noreferrer">
               <FaLinkedin />
-            </a>
+            </a> */}
             <a href="mailto:skyinten58@gmail.com">
               <FaEnvelope />
             </a>
-            <a href="https://www.instagram.com/skyinten?igsh=cXQ4c3E5aW91dDgx">
+            {/* <a href="https://www.instagram.com/skyinten?igsh=cXQ4c3E5aW91dDgx">
               <FaInstagram />
-            </a>
+            </a> */}
           </div>
         </div>
 
@@ -30,18 +31,18 @@ function Footer() {
             <h4>About</h4>
             <a href="#">Our Story</a>
             <a href="#">Mentor Program</a>
-            <a href="#">Contact Us</a>
+            <Link to="/contact">Contact Us</Link>
           </div>
           <div>
             <h4>Platform</h4>
-            <a href="#">Courses</a>
-            <a href="#">Hackathons</a>
-            <a href="#">Community</a>
+            <Link to="/courses">Courses</Link>
+            <Link to="/hackathons">Hackathons</Link>
+            <Link to="/community">Community</Link>
           </div>
           <div>
             <h4>Resources</h4>
             <a href="#">Blog</a>
-            <a href="#">FAQs</a>
+            <Link to="/FAQs">FAQs</Link>
             <a href="#">Support</a>
           </div>
         </div>

@@ -1,0 +1,264 @@
+:root {
+  --dark: #060505;
+  --panel: #6be1e9;
+  --panel-2: #76e0e6;
+}
+
+.exam-root {
+  min-height: 100vh;
+  background: #7ee0e9;
+  padding-bottom: 20px;
+}
+
+.exam-root * {
+  box-sizing: border-box;
+}
+
+
+
+/* Exam Instructions */
+
+.instructions-root {
+  background: #8ae5ed;
+  min-height: 100vh;
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.instructions-container {
+  max-width: 850px;
+  width: 100%;
+  background: #fff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.instructions-container h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.instructions-container h2 {
+  margin-top: 25px;
+  font-size: 22px;
+}
+
+.instructions-container ul {
+  margin-top: 10px;
+  padding-left: 22px;
+}
+
+.instructions-container li {
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+.start-btn {
+  background: #222;
+  color: #fff;
+  border: none;
+  padding: 14px 32px;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 30px;
+}
+
+.start-btn:hover {
+  background: #000;
+}
+
+
+/* Exam Interface */
+
+.topbar {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  background: var(--dark);
+  color: white;
+  padding: 12px 22px;
+  gap: 12px;
+}
+
+.title {
+  justify-self: start;
+  font-size: 20px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.center-header {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  justify-self: center;
+}
+
+.section-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+}
+
+.section-label {
+  font-weight: 700;
+  color: white;
+}
+
+.boxes {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+}
+
+.num-box {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  border: 2px solid #333;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.num-box.active {
+  background: red;
+  color: white;
+}
+
+.num-box.answered {
+  background: #4f7d5d;
+}
+
+.timer {
+  justify-self: end;
+  background: #dcdcdc;
+  color: black;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+
+.content {
+  display: flex;
+  flex: 1;
+}
+
+.left {
+  flex: 0 0 50%;
+  padding: 36px;
+  background: var(--panel-2);
+  border-right: 2px solid rgba(0, 0, 0, 0.08);
+}
+
+.question-text {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+.right {
+  flex: 0 0 50%;
+  padding: 36px;
+  background: var(--panel);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: white;
+  padding: 12px;
+  border-radius: 4px;
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+
+.option.selected {
+  border-color: #2f9eaa;
+}
+
+.controls {
+  margin-top: auto;
+  display: flex;
+  gap: 14px;
+  justify-content: flex-end;  
+  width: 100%; 
+}
+
+.control-btn {
+  background: rgb(137 137 197);
+  padding: 10px 18px;
+  border-radius: 4px;
+  cursor: pointer;
+  border: none;
+  font-weight: 600;
+}
+
+.control-btn:disabled {
+  opacity: 0.5;
+}
+
+
+
+/*CODING SECTION — EXTRA CSS */
+
+
+.left h2 {
+  margin-bottom: 10px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.left h3 {
+  margin-top: 25px;
+  margin-bottom: 10px;
+}
+
+textarea {
+  resize: vertical;
+  outline: none;
+}
+
+textarea:focus {
+  border-color: #2f9eaa;
+  box-shadow: 0 0 4px rgba(47, 158, 170, 0.5);
+}
+
+.code-output {
+  background: #ffffff;
+  padding: 12px;
+  border-radius: 6px;
+  border: 2px solid #ccc;
+  font-family: monospace;
+  margin-top: 12px;
+}
+
+.right .controls {
+  justify-content: flex-end;
+}
+
+.right .controls button {
+  min-width: 120px;
+}
+
+
+

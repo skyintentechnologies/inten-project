@@ -1,4 +1,4 @@
-import React from "react";
+import React, {useEffect} from "react";
 import "../styles/courses.css";
 import { Link } from "react-router-dom";
 import courseHero from "../assets/course-hero.svg";
@@ -15,6 +15,10 @@ import courseImg10 from "../assets/course10.webp";
 import courseImg11 from "../assets/course11.webp";
 
 function Courses() {
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
   const handleScroll = () => {
     const section = document.querySelector(".top-courses");
     if (section) {

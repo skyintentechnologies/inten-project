@@ -1,8 +1,13 @@
-import React from "react";
+import React, {useEffect} from "react";
 import "../styles/contact.css";
+import { Link } from "react-router-dom";
 import contactBannerImg from "../assets/contactBanner.webp";
 
 const Contact = () => {
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
   const scrollToInfo = () => {
     const contactSection = document.querySelector(".contact-section");
     if (contactSection) {
@@ -41,7 +46,10 @@ const Contact = () => {
               rows="3"
               required
             ></textarea>
-            <button type="submit">Submit</button>
+            {/* <button type="submit">Submit</button> */}
+            <Link to="/HackathonExam/ExamInstructions" className="submit">
+              Submit
+            </Link>
           </form>
         </div>
       </section>

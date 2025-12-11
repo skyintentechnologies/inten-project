@@ -2,8 +2,15 @@ import React, { Suspense, lazy } from "react";
 import { Routes, Route, useLocation } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
+import FAQs from "./components/FAQs";
+import Community from "./components/Community";
 import "./index.css";
-import { ToastContainer} from 'react-toastify';
+import { ToastContainer } from "react-toastify";
+
+// Exam pages
+import ExamInstructions from "./pages/HackathonExam/ExamInstructions";
+import ExamInterface from "./pages/HackathonExam/ExamInterface";
+import ExamInterfaceCode from "./pages/HackathonExam/ExamInterfaceCode";
 
 
 // Existing Pages
@@ -13,7 +20,9 @@ const Hackathons = lazy(() => import("./pages/Hackathons"));
 const Contact = lazy(() => import("./pages/Contact"));
 const About = lazy(() => import("./pages/About"));
 const LoginSignup = lazy(() => import("./components/LoginSignup"));
-const StudentDashboard = lazy(() => import("./pages/Dashboard/StudentDashboard"));
+const StudentDashboard = lazy(() =>
+  import("./pages/Dashboard/StudentDashboard")
+);
 const AdminDashboard = lazy(() => import("./pages/Dashboard/AdminDashboard"));
 const Payment = lazy(() => import("./components/Payment"));
 const ForgetPassword = lazy(() => import("./components/ForgetPassword"));
@@ -42,14 +51,18 @@ const MobileApp = lazy(() => import("./hackathonCards/MobileApp"));
 const UIUX = lazy(() => import("./hackathonCards/UIUX"));
 const WebDev = lazy(() => import("./hackathonCards/WebDev"));
 
-
 function App() {
   const location = useLocation();
-  const hideLayout = location.pathname === "/login" || location.pathname.startsWith("/payment");
+  const hideLayout =
+    location.pathname === "/login" ||
+    location.pathname.startsWith("/payment") ||
+    location.pathname.startsWith("/HackathonExam/ExamInstructions") ||
+    location.pathname.startsWith("/HackathonExam/ExamInterface") ||
+    location.pathname.startsWith("/HackathonExam/ExamInterfaceCode");
 
   return (
     <div className="app-container">
-      <ToastContainer/>
+      <ToastContainer />
       {!hideLayout && <Navbar />}
 
       <Suspense fallback={<div className="page-loader">Loading...</div>}>
@@ -81,23 +94,41 @@ function App() {
 
             <Route path="/payment" element={<Payment />} />
             <Route path="/forgetPassword" element={<ForgetPassword />} />
-            <Route path="/verifyMail" element={<VerifyMail/>} />
+            <Route path="/verifyMail" element={<VerifyMail />} />
 
             {/* --- Hackathon Pages --- */}
             <Route path="hackathon/aiinnovation" element={<AIInnovation />} />
             <Route path="hackathon/codeclash" element={<CodeClash />} />
             <Route path="hackathon/datascience" element={<DataScience />} />
-            <Route path="hackathon/frontendsprint" element={<FrontendSprint />} />
+            <Route
+              path="hackathon/frontendsprint"
+              element={<FrontendSprint />}
+            />
             <Route path="hackathon/mobileapp" element={<MobileApp />} />
             <Route path="hackathon/uiux" element={<UIUX />} />
             <Route path="hackathon/webdev" element={<WebDev />} />
+
+            <Route
+              path="/HackathonExam/ExamInstructions"
+              element={<ExamInstructions />}
+            />
+            <Route
+              path="/HackathonExam/ExamInterface"
+              element={<ExamInterface />}
+            />
+            <Route
+              path="/HackathonExam/ExamInterfaceCode"
+              element={<ExamInterfaceCode />}
+            />
+
+            <Route path="/FAQs" element={<FAQs />} />
+            <Route path="/community" element={<Community />} />
 
           </Routes>
         </main>
       </Suspense>
 
       {!hideLayout && !location.pathname.startsWith("/dashboard") && <Footer />}
-
     </div>
   );
 }

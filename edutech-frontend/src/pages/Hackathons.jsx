@@ -1,4 +1,4 @@
-import React from "react";
+import React, {useEffect} from "react";
 import "../styles/hackathons.css";
 import { Link } from "react-router-dom";
 import hackImg1 from "../assets/hack1.webp";
@@ -11,6 +11,10 @@ import hackImg7 from "../assets/hack7.webp";
 import hackathonHero from "../assets/hackathon-hero.webp";
 
 function Hackathons() {
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
   const handleScroll = () => {
     const section = document.querySelector(".hackathon-list");
     if (section) {
